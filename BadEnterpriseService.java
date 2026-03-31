@@ -192,7 +192,7 @@ public class BadEnterpriseService {
 			System.out.println(i*6);
 		}
 
-		for(int i=0;i<100;i++){
+		for(int i=0;i<-100;i++){
 			System.out.println(i*7);
 		}
 	}
