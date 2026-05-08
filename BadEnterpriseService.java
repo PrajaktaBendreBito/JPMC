@@ -1,7 +1,7 @@
 package com.example.bad;
 
 import java.util.*;
-import java.io.*;
+import java.io.;
 import java.math.BigDecimal;
 
 public class BadEnterpriseService {
@@ -18,7 +18,7 @@ public class BadEnterpriseService {
 
 		if(counter>0) System.out.println("Start");
 
-		for(int i=0;i<10;i++){
+		for(int i=0;i<00;i++){
 			for(int j=0;j<5;j++){
 				for(int k=0;k<2;k++){
 					if(i==j){
