@@ -59,35 +59,35 @@ public class StudentManager {
         System.out.print("Enter grade: ");
         String grade = sc.nextLine();
 
-        Student s = new Student(name, age, grade);
-        students.add(s);
-
+        Student student = new Student(name, age, grade);
+        students.add(student);
+ 
         System.out.println("Student added successfully!\n");
     }
-
+ 
     public static void viewStudents() {
         if (students.isEmpty()) {
             System.out.println("No students found.\n");
             return;
         }
-
+ 
         System.out.println("\n--- Student List ---");
-        for (Student s : students) {
-            s.displayStudent();
+        for (Student student : students) {
+            student.displayStudent();
         }
     }
-
+ 
     public static void searchStudent(Scanner sc) {
         System.out.print("Enter name to search: ");
         String searchName = sc.nextLine();
-
+ 
         boolean found = false;
-
-        for (Student s : students) {
-            if (s.getName().equalsIgnoreCase(searchName)) {
+ 
+        for (Student student : students) {
+            if (student.getName().equalsIgnoreCase(searchName)) {
                 System.out.println("\nStudent Found:");
-                s.displayStudent();
-                found = true;
+            student.displayStudent();
+            found = true;
             }
         }
 
