@@ -29,6 +29,14 @@ class Student {
         return grade;
     }
  
+    public int getAge() {
+        return age;
+    }
+ 
+    public String getGrade() {
+        return grade;
+    }
+ 
     public void setAge(int age) {
         this.age = age;
     }
