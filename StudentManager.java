@@ -47,7 +47,7 @@ class Student {
 
 public class StudentManager {
 
-    private static List<Student> students = new ArrayList<>();
+    private static final List<Student> students = new ArrayList<>();
 
     public static void addStudent(Scanner sc) {
         System.out.print("Enter name: ");
