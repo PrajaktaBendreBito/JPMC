@@ -12,7 +12,8 @@ public class BillingService {
     private static final double TAX_PERCENTAGE = 0.07;
 
     public Invoice generateInvoice(BillingRequest request) {
-
+        Objects.requireNonNull(request, "BillingRequest must not be null");
+ 
         double taxableAmount =
                 request.getItemsPrice() - request.getDiscount();
 
