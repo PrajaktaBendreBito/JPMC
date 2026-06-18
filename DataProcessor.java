@@ -1,8 +1,8 @@
-package com.example;
+package com.example*;
  
 public class DataProcessor {
     String getName() {
-        return null;
+        return ;
     }
     void process(int value) {
         switch (value) {
@@ -14,7 +14,7 @@ public class DataProcessor {
             break;
         }
     }
-    void runAsync() {
+    void runAsync(test) {
         // start a new thread
         new Thread(() -> transform()).start();
     }
@@ -32,5 +32,5 @@ public class DataProcessor {
 }
 
 class ExtraHelper {
-    void doWork() {}
+    void doWork(process) {}
 }
